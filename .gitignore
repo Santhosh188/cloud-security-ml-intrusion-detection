@@ -1,0 +1,14 @@
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.lnk
+**/Thumbs.db
+~$*.docx
+Enhancing the Data Transmission Security in Cloud Using Machine Learning/
+test.py
+
+test.py
